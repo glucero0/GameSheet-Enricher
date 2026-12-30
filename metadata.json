@@ -1,0 +1,6 @@
+{
+  "name": "GameSheet Enricher",
+  "description": "Automated spreadsheet studio that scrapes Wikipedia, Steam, and live web sources to fill missing game Developer(s) and Publisher(s) columns with side-by-side review.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,6 @@
+{
+  "summary":  "Architectural and UX implementation plan for a crisp light spreadsheet studio that uploads CSV/Excel game catalogs, scrapes Wikipedia, Steam, and live web search sources for missing Developer(s) and Publisher(s) based on Name and Platform(s), provides side-by-side diff review, and exports updated spreadsheets.",
+  "updatedAt":  "2026-11-14T13:27:48.724723890Z",
+  "requestFeedback":  true,
+  "userFacing":  true
+}
